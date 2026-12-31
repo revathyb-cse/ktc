@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+    <style>
+        .a{
+            padding-left: 700px;
+        }
+        .b{
+            font-weight: bolder;
+            color: white;
+            white-space: nowrap;
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+        }
+        body{
+          background-image: url('back3.jpeg');
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          margin: 0;
+          padding: 0;
+        }
+        .hot{
+          margin-left: 50px;
+          margin-top: 50px;
+          box-shadow: 0 0 10px black;
+          border-radius: 10px;
+        }
+        .last{
+          background-color: #A65E19;
+          margin: 0;
+          margin-top: 25px;
+          text-align: center;
+          color: white;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2" style="background-image: url('nav.png');">
+  <div class="container-fluid">
+    <img class="avatar-img" src="KTC.png" alt="mdo" width="50" height="50">
+    <h5 class="b">Kala Tiffin Center</h5>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel" >Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="a">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="menu.html">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reg.html">Booking</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+<br/>
+<div id="carouselExampleContent" class="carousel slide">
+  <div class="carousel-inner rounded-5">
+    <div class="carousel-item active">
+      <div class="d-flex flex-column justify-content-center bg-subtle-primary p-9 bg-1 rounded-5" style="min-height: 320px;background-image: url('left.png');">
+        <h3>Welcome to Kala Tiffin Center</h3>
+        <p class="fg-emphasis-secondary mb-3">Fresh, tasty and delicious South Indian food.</p>
+        <div><a class="btn-solid theme-primary" href="menu.html">Explore more</a></div>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <div class="d-flex flex-column justify-content-center text-center bg-subtle-success p-9 bg-2 rounded-5" style="min-height: 320px; background-image: url('center.png');">
+        <h3>About us</h3>
+        <p class="fg-emphasis-secondary mb-3">We serve fresh, delicious and hygienic South Indian tiffin with quality ingredients and affordable prices.</p>
+        <div><a class="btn-solid theme-success" href="about.html">Know more</a></div>
+      </div>
+    </div>
+    <div  class="carousel-item" >
+      <div class="d-flex flex-column justify-content-center text-end bg-subtle-warning p-9 bg-3 rounded-5" style="min-height: 320px ; background-image: url('right.png');" >
+        <h3>Your Favourite Tiffin Spot!</h3>
+        <p class="fg-emphasis-secondary mb-3">Taste the tradition with every bite!</p>
+        <div><a class="btn-solid theme-inverse" href="contact.html">Contact us</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="d-flex justify-content-center gap-2">
+    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleContent" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem;">
+      <span class="carousel-icon-prev" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleContent" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem;">
+      <span class="carousel-icon-next" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</div>
+<div class="grid text-center grid-cols-4">
+  <div>
+    <img src="KA TC.jpeg" height="500px" width="600px" class= "hot">
+
+  </div>
+  <div style="color: black;margin-left: 100px;margin-top: 100px;">
+    <h1>Our Journey</h1>
+    <h2 style="white-space: nowrap;">Every Great Taste Has a Story!</h2>
+    <br/>
+    
+    <p style="color: black; text-align: center;">
+Kala Tiffin Center began with a simple passion for serving
+delicious and traditional South Indian food. Our aim is to bring
+fresh, tasty and hygienic food to every customer at affordable prices.
+
+With love, care and dedication, we continue our journey of sharing
+authentic South Indian flavours and making every meal a happy experience.
+</p><br/>
+<h3>Kala Tiffin Center – Serving Taste with Love!</h3>
+  </div>
+  
+</div>
+<div class="row row-cols-4" style="margin-top: 20px;">
+  <div class="col"><div class="card" style="width: 18rem;" style="margin-left: 50px;">
+  <div class="card-body" style="background-color: #A65E19;color: white;">
+    <img src="dosa.png" class="card-img" alt="..." >
+    <h5 class="mt-2 mb-0">Fresh & Tasty Food</h5>
+    <p class="card-text fg-2" style="color: white;">Freshly prepared South Indian dishes with delicious traditional taste.</p>
+    <small class="fg-3" style="color: white;">Made Fresh Every Day</small>
+  </div>
+</div></div>
+  <div class="col">
+    <div class="card" style="width: 18rem;" style="margin-left: 50px;">
+  <div class="card-body" style="background-color:#A65E19;color: white;">
+    <img src="chef.png" class="card-img" alt="..." style="height: 251px;">
+    <h5 class="mt-2 mb-0" >Clean & Hygienic</h5>
+    <p class="card-text fg-2" style="color: white;">Clean food preparation and hygienic serving for every customer.</p>
+    <small class="fg-3" style="color: white;">Your Health Matters</small>
+  </div>
+</div>
+  </div>
+  <div class="col">
+    <div class="card" style="width: 18rem;" style="margin-left: 50px;">
+  <div class="card-body" style="background-color: #A65E19;color: white;">
+    <img src="break.png" class="card-img" alt="..." style="height: 275px;">
+    <h5 class="mt-2 mb-0">Affordable Prices</h5>
+    <p class="card-text fg-2" style="color: white;">Enjoy your favourite tiffin items at reasonable prices.</p>
+    <small class="fg-3" style="color: white;">Quality at Best Prices</small>
+  </div>
+</div>
+  </div>
+  <div class="col">
+    <div class="card" style="width: 18rem;" style="margin-left: 50px;">
+  <div class="card-body" style="background-color: #A65E19;color: white;">
+    <img src="fam.png" class="card-img" alt="..." style="height: 275px;">
+    <h5 class="mt-2 mb-0">Traditional Taste</h5>
+    <p class="card-text fg-2" style="color: white;">Enjoy the authentic taste of homemade South Indian tiffin.</p>
+    <small class="fg-3" style="color: white;">Taste the Tradition</small>
+  </div>
+</div>
+  </div>
+</div>
+<div >
+    <h4 class="last">Copyright © 2026 Kala Tiffin Center. All Rights Reserved.</h4>
+</div>
+</body>
+</html>
